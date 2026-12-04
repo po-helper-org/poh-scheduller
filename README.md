@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Синхронизация календаря Exchange → Google на сервере не запущена; календарь PO теперь виджет.
+>
+> **Куда смотреть теперь:**
+> - [poh-widget-calendar](https://github.com/po-helper-org/poh-widget-calendar) — календарь в Element
+> - [poh-mail-core](https://github.com/po-helper-org/poh-mail-core) — DavMail и доступ к Exchange
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # poh-scheduller — calendar sync (Exchange → Google, reclaim-friendly)
 
 One-way, **notification-safe** sync of the corporate Exchange calendar into Google,
